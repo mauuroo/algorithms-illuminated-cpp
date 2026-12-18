@@ -1,0 +1,8 @@
+.directory
+.vscode
+build/
+datasets/
+
+*.o
+*.out
+main
